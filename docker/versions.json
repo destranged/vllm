@@ -2,19 +2,19 @@
   "_comment": "Auto-generated from Dockerfile ARGs. Do not edit manually. Run: python tools/generate_versions_json.py",
   "variable": {
     "CUDA_VERSION": {
-      "default": "13.0.2"
+      "default": "13.3.0"
     },
     "PYTHON_VERSION": {
       "default": "3.12"
     },
     "UBUNTU_VERSION": {
-      "default": "22.04"
+      "default": "26.04"
     },
     "BUILD_BASE_IMAGE": {
-      "default": "nvidia/cuda:13.0.2-devel-ubuntu22.04"
+      "default": "nvidia/cuda:13.3.0-devel-ubuntu26.04"
     },
     "FINAL_BASE_IMAGE": {
-      "default": "nvidia/cuda:13.0.2-base-ubuntu22.04"
+      "default": "nvidia/cuda:13.3.0-base-ubuntu26.04"
     },
     "BUILD_OS": {
       "default": "ubuntu"
